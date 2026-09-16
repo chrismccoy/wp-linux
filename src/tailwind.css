@@ -1,0 +1,314 @@
+/**
+ * WP Linux — Tailwind source stylesheet.
+ *
+ * Compiled to assets/css/theme.css by the standalone Tailwind CLI:
+ *   npm run build   (minified, one-shot)
+ *   npm run watch   (rebuild on change)
+ *
+ * Fonts are not declared here. JetBrains Mono is self-hosted: the @font-face
+ * rules live in assets/css/fonts.css and the files in assets/fonts/, enqueued
+ * separately by inc/enqueue.php so a child theme can dequeue them.
+ */
+
+@tailwind base;
+@tailwind components;
+
+@layer base {
+	/* Set on <html> as well as <body> so the background survives short pages
+	   and rubber-band scrolling. */
+	html {
+		background-color: theme('colors.term.bg');
+	}
+
+	/* Applied globally so tag sections and in-content heading anchors alike
+	   clear the sticky header when jumped to. */
+	:target {
+		scroll-margin-top: 5rem;
+	}
+
+	/*
+	 * The hidden attribute has to beat the display utilities. Preflight already
+	 * sets [hidden] { display: none }, but .tap-target sets inline-flex at the
+	 * same specificity and later in the cascade, so a chip hidden by the tag
+	 * filter would stay on screen without this.
+	 */
+	[hidden] {
+		display: none !important;
+	}
+
+	/* A visible focus indicator on every interactive element, including the
+	   search and contact fields. */
+	:where(a, button, input, textarea, select, summary, [tabindex]):focus-visible {
+		outline: 2px solid theme('colors.term.green');
+		outline-offset: 2px;
+	}
+
+	/* Row and border hovers are driven by `transition`. */
+	@media (prefers-reduced-motion: reduce) {
+		*,
+		::before,
+		::after {
+			animation-duration: 0.01ms !important;
+			animation-iteration-count: 1 !important;
+			transition-duration: 0.01ms !important;
+			scroll-behavior: auto !important;
+		}
+	}
+}
+
+@layer components {
+	/* WordPress core requires this class for accessible hidden text. */
+	.screen-reader-text {
+		border: 0;
+		clip: rect(1px, 1px, 1px, 1px);
+		clip-path: inset(50%);
+		height: 1px;
+		margin: -1px;
+		overflow: hidden;
+		padding: 0;
+		position: absolute !important;
+		width: 1px;
+		word-wrap: normal !important;
+	}
+
+	.screen-reader-text:focus {
+		background-color: theme('colors.term.panel');
+		border: 1px solid theme('colors.term.green');
+		clip: auto !important;
+		clip-path: none;
+		color: theme('colors.zinc.100');
+		display: block;
+		font-size: 0.875rem;
+		height: auto;
+		left: 0.5rem;
+		line-height: 1.5;
+		padding: 0.75rem 1rem;
+		text-decoration: none;
+		top: 0.5rem;
+		width: auto;
+		z-index: 100000;
+	}
+
+	/* Skip link — first focusable element in <body>, hidden until focused. */
+	.wplinux-skip-link {
+		@apply sr-only;
+	}
+
+	.wplinux-skip-link:focus {
+		@apply not-sr-only fixed left-2 top-2 z-50 bg-term-panel border border-term-green px-4 py-3 text-sm text-zinc-100 no-underline;
+	}
+
+	/* Primary nav scrolls sideways on narrow screens instead of overflowing. */
+	.wplinux-nav {
+		scrollbar-width: none;
+		-ms-overflow-style: none;
+	}
+
+	.wplinux-nav::-webkit-scrollbar {
+		display: none;
+	}
+
+	/* Post and page body styling. the_content() emits unclassed HTML, so the
+	   typography the design calls for is defined here rather than with utility
+	   classes on individual elements. */
+	.entry-content > * + * {
+		@apply mt-4;
+	}
+
+	.entry-content p {
+		@apply text-sm leading-7 text-zinc-300;
+	}
+
+	/* Source: <h2 class="text-sm font-bold text-term-green mt-6"> */
+	.entry-content h2 {
+		@apply text-sm font-bold text-term-green mt-6 tracking-widest;
+	}
+
+	.entry-content h3 {
+		@apply text-sm font-bold text-term-cyan mt-5;
+	}
+
+	.entry-content h4,
+	.entry-content h5,
+	.entry-content h6 {
+		@apply text-sm font-bold text-zinc-200 mt-4;
+	}
+
+	.entry-content a {
+		@apply text-term-cyan underline underline-offset-4 hover:text-term-green;
+	}
+
+	/* Source: <ul class="list-disc ml-5 text-zinc-400 space-y-1"> */
+	.entry-content ul {
+		@apply list-disc ml-5 text-zinc-400 space-y-1;
+	}
+
+	.entry-content ol {
+		@apply list-decimal ml-5 text-zinc-400 space-y-1;
+	}
+
+	.entry-content li > ul,
+	.entry-content li > ol {
+		@apply mt-1;
+	}
+
+	.entry-content strong,
+	.entry-content b {
+		@apply text-zinc-200 font-bold;
+	}
+
+	/* Source: <pre class="bg-term-bg border border-term-border rounded p-4
+	   text-xs leading-5 overflow-x-auto"> */
+	.entry-content pre {
+		@apply bg-term-bg border border-term-border rounded p-4 text-xs leading-5 overflow-x-auto;
+	}
+
+	.entry-content pre code {
+		@apply bg-transparent border-0 p-0 text-xs;
+	}
+
+	/* Source: inline <code class="bg-term-bg border border-term-border px-1
+	   py-0.5 text-xs"> */
+	.entry-content :not(pre) > code {
+		@apply bg-term-bg border border-term-border px-1 py-0.5 text-xs text-zinc-200;
+	}
+
+	/* Source: <hr class="border-term-border my-6"> */
+	.entry-content hr {
+		@apply border-term-border my-6;
+	}
+
+	.entry-content blockquote {
+		@apply border-l-2 border-term-border pl-4 text-term-dim italic;
+	}
+
+	.entry-content img {
+		@apply max-w-full h-auto rounded border border-term-border;
+	}
+
+	.entry-content figure {
+		@apply my-6;
+	}
+
+	.entry-content figcaption {
+		@apply text-2xs text-term-dim mt-2;
+	}
+
+	/* Search-term highlighting inside rendered content. */
+	.entry-content mark {
+		@apply bg-term-yellow text-term-bg px-1;
+	}
+
+	.entry-content table {
+		@apply w-full text-xs border border-term-border;
+	}
+
+	.entry-content th,
+	.entry-content td {
+		@apply border border-term-border px-3 py-2 text-left;
+	}
+
+	.entry-content th {
+		@apply text-term-green font-bold;
+	}
+
+	/* Classic editor alignment classes. */
+	.entry-content .alignleft {
+		@apply float-left mr-4 mb-4;
+	}
+
+	.entry-content .alignright {
+		@apply float-right ml-4 mb-4;
+	}
+
+	.entry-content .aligncenter {
+		@apply mx-auto block;
+	}
+
+	.entry-content .wp-caption {
+		@apply max-w-full;
+	}
+
+	.entry-content .wp-caption-text {
+		@apply text-2xs text-term-dim mt-2;
+	}
+
+	/* Terminal-styled status output for the contact form (both the AJAX and the
+	   no-JS redirect path render into this block). */
+	.wplinux-form-status:empty {
+		@apply hidden;
+	}
+}
+
+@tailwind utilities;
+
+@layer utilities {
+	/* Guarantees a 44x44 tap target below sm: without altering desktop metrics,
+	   where the px-2 py-1 chips keep their exact size. */
+	.tap-target {
+		@apply inline-flex items-center min-h-tap sm:min-h-0;
+	}
+}
+
+@layer components {
+	/* Pagination chips, shared by the listing pagination and wp_link_pages()
+	   output inside long posts and pages. */
+	.wplinux-pagination .page-numbers {
+		@apply tap-target px-2 py-1 text-xs border border-term-border text-term-dim no-underline hover:border-term-green hover:text-term-green;
+	}
+
+	.wplinux-pagination .page-numbers.current {
+		@apply bg-zinc-100 text-term-bg font-bold border-zinc-100;
+	}
+
+	.wplinux-pagination .page-numbers.dots {
+		@apply border-transparent hover:border-transparent hover:text-term-dim;
+	}
+}
+
+@layer components {
+	/* Tag chips on the tags index. They are anchors in the markup and become
+	   filter toggles once js/tag-filter.js runs; both states use these rules so
+	   nothing shifts when the script loads. */
+	.wplinux-tag-chip {
+		@apply tap-target px-3 py-1.5 text-sm no-underline border border-term-border hover:bg-term-bg;
+	}
+
+	.wplinux-tag-chip.is-active {
+		@apply bg-term-green text-term-bg font-bold border-term-green hover:bg-term-green;
+	}
+
+	.wplinux-tag-chip.is-empty {
+		@apply border-dashed text-term-dim;
+	}
+}
+
+@layer components {
+	/* wp_list_pages() output in the page sidebar, with an asterisk marking the
+	   current page. */
+	.wplinux-pagelist ul {
+		@apply space-y-1;
+	}
+
+	.wplinux-pagelist a {
+		@apply block text-zinc-400 hover:text-term-cyan no-underline;
+	}
+
+	.wplinux-pagelist .current_page_item > a {
+		@apply text-term-cyan;
+	}
+
+	.wplinux-pagelist .current_page_item > a::after {
+		content: ' *';
+	}
+
+	/* Honeypot field: removed from the layout and from the accessibility tree,
+	   but still submitted by bots that fill every input they find. */
+	.wplinux-honeypot {
+		position: absolute !important;
+		left: -9999px;
+		height: 1px;
+		width: 1px;
+		overflow: hidden;
+	}
+}

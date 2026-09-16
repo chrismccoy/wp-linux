@@ -1,0 +1,17 @@
+{
+  "name": "wp-linux",
+  "version": "1.0.0",
+  "description": "Tailwind CSS build pipeline for the WP Linux WordPress theme.",
+  "license": "GPL-2.0-or-later",
+  "private": true,
+  "scripts": {
+    "build": "npx tailwindcss -i ./src/tailwind.css -o ./assets/css/theme.css --minify",
+    "watch": "npx tailwindcss -i ./src/tailwind.css -o ./assets/css/theme.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

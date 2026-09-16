@@ -1,0 +1,13 @@
+/*
+Theme Name: WP Linux
+Theme URI: https://github.com/chrismccoy/wp-linux
+Author: Chris McCoy
+Author URI: https://github.com/chrismccoy
+Description: A terminal blog theme. Posts are rendered as directory listings, single posts as man pages, and archives as tree output.
+Version: 1.0.0
+Requires at least: 6.3
+Tested up to: 6.6
+Requires PHP: 8.1
+Text Domain: wp-linux
+Tags: blog, two-columns, left-sidebar, right-sidebar, custom-menu, translation-ready, full-width-template
+*/

@@ -1,0 +1,2540 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+	WP Linux — demo content.
+
+	Import with Tools > Import > WordPress. Tick "Download and import file
+	attachments" is unnecessary: this file contains no media.
+
+	WXR cannot carry theme mods, the menu location assignment, or reading
+	settings. Run wp-linux-demo-setup.sh after importing, or set them by hand
+	as described in that file.
+-->
+<rss version="2.0"
+	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:wp="http://wordpress.org/export/1.2/"
+>
+<channel>
+	<title>fris@kernel</title>
+	<link>https://example.com</link>
+	<description>Minimal notes on Linux, dotfiles and building software that survives a reboot.</description>
+	<pubDate>Wed, 19 Aug 2026 09:00:00 +0000</pubDate>
+	<language>en-US</language>
+	<wp:wxr_version>1.2</wp:wxr_version>
+	<wp:base_site_url>https://example.com</wp:base_site_url>
+	<wp:base_blog_url>https://example.com</wp:base_blog_url>
+
+	<wp:author>
+		<wp:author_id>1</wp:author_id>
+		<wp:author_login><![CDATA[fris]]></wp:author_login>
+		<wp:author_email><![CDATA[fris@fris.net]]></wp:author_email>
+		<wp:author_display_name><![CDATA[fris]]></wp:author_display_name>
+		<wp:author_first_name><![CDATA[]]></wp:author_first_name>
+		<wp:author_last_name><![CDATA[]]></wp:author_last_name>
+	</wp:author>
+
+	<wp:category>
+		<wp:term_id>2</wp:term_id>
+		<wp:category_nicename><![CDATA[kernel]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[kernel]]></wp:cat_name>
+		<wp:category_description><![CDATA[Kernel internals, cgroups, schedulers and syscall plumbing.]]></wp:category_description>
+	</wp:category>
+	<wp:category>
+		<wp:term_id>3</wp:term_id>
+		<wp:category_nicename><![CDATA[bash]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[bash]]></wp:cat_name>
+		<wp:category_description><![CDATA[Shell scripting, safe boilerplate and build tooling.]]></wp:category_description>
+	</wp:category>
+	<wp:category>
+		<wp:term_id>4</wp:term_id>
+		<wp:category_nicename><![CDATA[arch]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[arch]]></wp:cat_name>
+		<wp:category_description><![CDATA[Arch Linux installs, maintenance and desktop plumbing.]]></wp:category_description>
+	</wp:category>
+	<wp:category>
+		<wp:term_id>5</wp:term_id>
+		<wp:category_nicename><![CDATA[network]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[network]]></wp:cat_name>
+		<wp:category_description><![CDATA[Packet capture, sockets and everything between two hosts.]]></wp:category_description>
+	</wp:category>
+
+	<wp:category>
+		<wp:term_id>11</wp:term_id>
+		<wp:category_nicename><![CDATA[security]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[security]]></wp:cat_name>
+		<wp:category_description><![CDATA[Keys, sandboxes, firewalls and the things that hold them.]]></wp:category_description>
+	</wp:category>
+	<wp:category>
+		<wp:term_id>12</wp:term_id>
+		<wp:category_nicename><![CDATA[storage]]></wp:category_nicename>
+		<wp:category_parent><![CDATA[]]></wp:category_parent>
+		<wp:cat_name><![CDATA[storage]]></wp:cat_name>
+		<wp:category_description><![CDATA[Filesystems, snapshots, encryption and full disks.]]></wp:category_description>
+	</wp:category>
+
+	<wp:tag>
+		<wp:term_id>6</wp:term_id>
+		<wp:tag_slug><![CDATA[kernel]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[kernel]]></wp:tag_name>
+	</wp:tag>
+	<wp:tag>
+		<wp:term_id>7</wp:term_id>
+		<wp:tag_slug><![CDATA[bash]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[bash]]></wp:tag_name>
+	</wp:tag>
+	<wp:tag>
+		<wp:term_id>8</wp:term_id>
+		<wp:tag_slug><![CDATA[arch]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[arch]]></wp:tag_name>
+	</wp:tag>
+	<wp:tag>
+		<wp:term_id>9</wp:term_id>
+		<wp:tag_slug><![CDATA[network]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[network]]></wp:tag_name>
+	</wp:tag>
+	<wp:tag>
+		<wp:term_id>10</wp:term_id>
+		<wp:tag_slug><![CDATA[systemd]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[systemd]]></wp:tag_name>
+	</wp:tag>
+	<wp:tag>
+		<wp:term_id>30</wp:term_id>
+		<wp:tag_slug><![CDATA[security]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[security]]></wp:tag_name>
+	</wp:tag>
+	<wp:tag>
+		<wp:term_id>31</wp:term_id>
+		<wp:tag_slug><![CDATA[storage]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[storage]]></wp:tag_name>
+	</wp:tag>
+	<wp:tag>
+		<wp:term_id>32</wp:term_id>
+		<wp:tag_slug><![CDATA[perf]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[perf]]></wp:tag_name>
+	</wp:tag>
+	<wp:tag>
+		<wp:term_id>33</wp:term_id>
+		<wp:tag_slug><![CDATA[pacman]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[pacman]]></wp:tag_name>
+	</wp:tag>
+	<wp:tag>
+		<wp:term_id>34</wp:term_id>
+		<wp:tag_slug><![CDATA[ssh]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[ssh]]></wp:tag_name>
+	</wp:tag>
+	<wp:tag>
+		<wp:term_id>35</wp:term_id>
+		<wp:tag_slug><![CDATA[tls]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[tls]]></wp:tag_name>
+	</wp:tag>
+	<wp:tag>
+		<wp:term_id>36</wp:term_id>
+		<wp:tag_slug><![CDATA[dns]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[dns]]></wp:tag_name>
+	</wp:tag>
+	<wp:tag>
+		<wp:term_id>37</wp:term_id>
+		<wp:tag_slug><![CDATA[nftables]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[nftables]]></wp:tag_name>
+	</wp:tag>
+	<wp:tag>
+		<wp:term_id>38</wp:term_id>
+		<wp:tag_slug><![CDATA[zfs]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[zfs]]></wp:tag_name>
+	</wp:tag>
+	<wp:tag>
+		<wp:term_id>39</wp:term_id>
+		<wp:tag_slug><![CDATA[btrfs]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[btrfs]]></wp:tag_name>
+	</wp:tag>
+	<wp:tag>
+		<wp:term_id>40</wp:term_id>
+		<wp:tag_slug><![CDATA[wayland]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[wayland]]></wp:tag_name>
+	</wp:tag>
+	<wp:tag>
+		<wp:term_id>41</wp:term_id>
+		<wp:tag_slug><![CDATA[git]]></wp:tag_slug>
+		<wp:tag_name><![CDATA[git]]></wp:tag_name>
+	</wp:tag>
+
+	<wp:term>
+		<wp:term_id>20</wp:term_id>
+		<wp:term_taxonomy><![CDATA[nav_menu]]></wp:term_taxonomy>
+		<wp:term_slug><![CDATA[primary]]></wp:term_slug>
+		<wp:term_name><![CDATA[Primary]]></wp:term_name>
+	</wp:term>
+
+	<item>
+		<title><![CDATA[Understanding cgroups v2]]></title>
+		<link>https://example.com/understanding-cgroups-v2/</link>
+		<pubDate>Mon, 10 Aug 2026 09:12:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=101</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>cgroups v2 finally makes resource control unified. One hierarchy instead of the v1 mess of per-controller trees, one writer per subtree, and a delegation model that survives contact with systemd.</p>
+
+<p>Before touching any knob, look at what already exists:</p>
+
+<pre><code>systemd-cgls --no-pager
+&#9500;&#9472;user.slice
+&#9474; &#9492;&#9472;user-1000.slice
+&#9474;   &#9492;&#9472;app.slice
+&#9474;     &#9492;&#9472;code.scope
+&#9474;       &#9492;&#9472;1234 nvim
+&#9492;&#9472;system.slice
+  &#9492;&#9472;docker.service
+    &#9492;&#9472;abc123 nginx</code></pre>
+
+<h2>1. Why v2?</h2>
+
+<p>v1 had race conditions and delegated controllers inconsistently. Each controller carried its own hierarchy, so a process could sit in one place for memory accounting and somewhere else entirely for CPU. v2 enforces a single unified tree and proper delegation through <code>cgroup.subtree_control</code>.</p>
+
+<p>The practical consequence: you can hand a subtree to an unprivileged manager and trust that it cannot escape. That is what makes rootless containers workable.</p>
+
+<h2>2. Limits that matter</h2>
+
+<p>Three interfaces cover almost every real workload:</p>
+
+<ul>
+<li><strong>memory.max</strong> — a hard limit with reclaim before the OOM killer runs.</li>
+<li><strong>cpu.max</strong> — a quota and period pair rather than an abstract share value.</li>
+<li><strong>io.max</strong> — per-device bytes-per-second and IOPS ceilings.</li>
+</ul>
+
+<p>Setting them through systemd keeps the state declarative instead of scattered across boot scripts:</p>
+
+<pre><code># limit a slice to 512M + 50% CPU
+sudo systemctl set-property app.slice MemoryMax=512M CPUQuota=50%
+cat /sys/fs/cgroup/app.slice/memory.peak</code></pre>
+
+<p>Read <code>memory.peak</code> after a load test rather than guessing. Most limits people set are wrong by an order of magnitude in one direction or the other.</p>
+
+<h2>3. Pressure Stall Information</h2>
+
+<p>PSI tells you when tasks are stalled waiting on a resource, which is far more useful than load average for autoscaling decisions. Load average counts runnable tasks; PSI counts lost time.</p>
+
+<pre><code>cat /proc/pressure/memory
+some avg10=1.23 avg60=0.42 total=123456
+full avg10=0.11 avg60=0.04 total=23456</code></pre>
+
+<p>The <em>some</em> line means at least one task stalled; <em>full</em> means every task stalled. If <code>full avg10</code> stays above two percent, your containers are throttling and no amount of replica tuning will hide it.</p>
+
+<h2>4. What to monitor</h2>
+
+<p>Export <code>memory.peak</code>, <code>cpu.stat</code> throttling counters and the PSI totals per slice. Three numbers per workload are enough to tell whether a limit is doing its job or quietly strangling the service.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[How cgroups v2 isolates containers. Limits, PSI and systemd slices.]]></excerpt:encoded>
+		<wp:post_id>101</wp:post_id>
+		<wp:post_date><![CDATA[2026-08-10 09:12:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-08-10 09:12:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-08-15 18:40:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-08-15 18:40:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[understanding-cgroups-v2]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>1</wp:is_sticky>
+		<category domain="category" nicename="kernel"><![CDATA[kernel]]></category>
+		<category domain="category" nicename="arch"><![CDATA[arch]]></category>
+		<category domain="post_tag" nicename="kernel"><![CDATA[kernel]]></category>
+		<category domain="post_tag" nicename="arch"><![CDATA[arch]]></category>
+		<category domain="post_tag" nicename="systemd"><![CDATA[systemd]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wplinux_file_ext]]></wp:meta_key>
+			<wp:meta_value><![CDATA[md]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[Bash strict mode is not enough]]></title>
+		<link>https://example.com/bash-strict-mode/</link>
+		<pubDate>Tue, 28 Jul 2026 11:05:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=102</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Every shell script tutorial opens with the same three flags, and every one of them leaves holes wide enough to lose a production database through.</p>
+
+<pre><code>set -euo pipefail</code></pre>
+
+<h2>1. What the flags actually do</h2>
+
+<p><code>-e</code> exits on an unchecked non-zero status, <code>-u</code> treats unset variables as errors, and <code>-o pipefail</code> makes a pipeline fail when any stage fails rather than only the last one.</p>
+
+<p>What <code>-e</code> does not do is fire inside a command substitution used in an assignment, inside a condition, or on the left side of <code>&amp;&amp;</code>. That is where the surprises live.</p>
+
+<h2>2. Add an internal field separator</h2>
+
+<p>Word splitting on spaces is the single most common source of silent breakage. Restrict it:</p>
+
+<pre><code>IFS=$'\n\t'</code></pre>
+
+<p>Filenames with spaces stop splitting into fragments, and loops over command output behave the way they read.</p>
+
+<h2>3. Trap and clean up</h2>
+
+<p>A script that creates temporary state must remove it on every exit path, not just the happy one:</p>
+
+<pre><code>tmp=$(mktemp -d)
+cleanup() { rm -rf "$tmp"; }
+trap cleanup EXIT INT TERM</code></pre>
+
+<h2>4. Quote everything, then check with shellcheck</h2>
+
+<p>Quoting is not a style preference. Run <code>shellcheck</code> in CI and treat its warnings as build failures — it catches the unquoted expansion you stopped seeing three months ago.</p>
+
+<ul>
+<li>Always quote parameter expansions: <code>"$var"</code>, <code>"${arr[@]}"</code>.</li>
+<li>Prefer <code>[[ ]]</code> over <code>[ ]</code> in bash.</li>
+<li>Use <code>local</code> for every variable inside a function.</li>
+</ul>
+
+<p>The full boilerplate is six lines. It has prevented more incidents than any monitoring dashboard I have ever built.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[set -euo pipefail is not enough. Safer boilerplate for scripts.]]></excerpt:encoded>
+		<wp:post_id>102</wp:post_id>
+		<wp:post_date><![CDATA[2026-07-28 11:05:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-07-28 11:05:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-07-28 11:05:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-07-28 11:05:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[bash-strict-mode]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="bash"><![CDATA[bash]]></category>
+		<category domain="post_tag" nicename="bash"><![CDATA[bash]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wplinux_file_ext]]></wp:meta_key>
+			<wp:meta_value><![CDATA[sh]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[Arch install 2026]]></title>
+		<link>https://example.com/arch-install-2026/</link>
+		<pubDate>Tue, 14 Jul 2026 20:30:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=103</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>This is the install log I actually follow, trimmed of everything that turned out to be optional. Full disk encryption, BTRFS subvolumes for snapshots, and Secure Boot with my own keys.</p>
+
+<h2>1. Partition and encrypt</h2>
+
+<p>One EFI system partition, one LUKS2 container, nothing else. Swap lives in a file inside BTRFS so resizing never means repartitioning.</p>
+
+<pre><code>cryptsetup luksFormat --type luks2 /dev/nvme0n1p2
+cryptsetup open /dev/nvme0n1p2 cryptroot
+mkfs.btrfs /dev/mapper/cryptroot</code></pre>
+
+<h2>2. Subvolume layout</h2>
+
+<p>Snapshots are only useful if the layout excludes the directories you never want rolled back.</p>
+
+<ul>
+<li><code>@</code> mounted at <code>/</code></li>
+<li><code>@home</code> mounted at <code>/home</code></li>
+<li><code>@log</code> mounted at <code>/var/log</code></li>
+<li><code>@pkg</code> mounted at <code>/var/cache/pacman/pkg</code></li>
+</ul>
+
+<h2>3. Unified kernel image</h2>
+
+<p>A unified kernel image bundles the kernel, initramfs and command line into one signed EFI binary. That is the piece that makes Secure Boot practical rather than theatrical.</p>
+
+<pre><code>mkinitcpio -P
+sbctl sign -s /efi/EFI/Linux/arch-linux.efi</code></pre>
+
+<h2>4. Verify before rebooting</h2>
+
+<p>Check that the signature enrolled, that the fstab UUIDs match the mapper device, and that a fallback entry exists. Then reboot once and never think about it again.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Reproducible install: LUKS + BTRFS + Secure Boot.]]></excerpt:encoded>
+		<wp:post_id>103</wp:post_id>
+		<wp:post_date><![CDATA[2026-07-14 20:30:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-07-14 20:30:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-07-14 20:30:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-07-14 20:30:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[arch-install-2026]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="arch"><![CDATA[arch]]></category>
+		<category domain="post_tag" nicename="arch"><![CDATA[arch]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wplinux_file_ext]]></wp:meta_key>
+			<wp:meta_value><![CDATA[log]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[tcpdump in five examples]]></title>
+		<link>https://example.com/tcpdump-in-5-examples/</link>
+		<pubDate>Tue, 30 Jun 2026 08:45:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=104</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Five invocations cover most of what I ever need on a box that is misbehaving. Everything else is a variation on these.</p>
+
+<h2>1. Watch DNS only</h2>
+
+<pre><code>tcpdump -i any -n port 53</code></pre>
+
+<p><code>-n</code> matters: without it tcpdump resolves addresses, which generates the very DNS traffic you are trying to observe.</p>
+
+<h2>2. Catch the TLS handshake</h2>
+
+<pre><code>tcpdump -i any -n 'tcp port 443 and (tcp[((tcp[12:1] &amp; 0xf0) >> 2)] = 0x16)'</code></pre>
+
+<p>That byte offset selects the TLS record type for handshake, so you see client hellos without drowning in application data.</p>
+
+<h2>3. Find the slow API call</h2>
+
+<pre><code>tcpdump -i any -n -ttt host api.internal and port 8080</code></pre>
+
+<p><code>-ttt</code> prints the delta between packets. The gap in the middle of the trace is your latency, and it will usually be sitting right before the server's first response byte.</p>
+
+<h2>4. Write a capture for later</h2>
+
+<pre><code>tcpdump -i any -n -s 0 -w /tmp/trace.pcap host 10.0.0.7</code></pre>
+
+<h2>5. Ring buffer for intermittent faults</h2>
+
+<pre><code>tcpdump -i any -n -w /tmp/ring.pcap -C 100 -W 10</code></pre>
+
+<p>Ten files, one hundred megabytes each, rotating. Leave it running until the fault reproduces, then hand the newest file to Wireshark.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Five tcpdump one-liners for DNS, TLS and slow APIs.]]></excerpt:encoded>
+		<wp:post_id>104</wp:post_id>
+		<wp:post_date><![CDATA[2026-06-30 08:45:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-06-30 08:45:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-06-30 08:45:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-06-30 08:45:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[tcpdump-in-5-examples]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="network"><![CDATA[network]]></category>
+		<category domain="post_tag" nicename="network"><![CDATA[network]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wplinux_file_ext]]></wp:meta_key>
+			<wp:meta_value><![CDATA[pcap]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[Dotfiles are code]]></title>
+		<link>https://example.com/dotfiles-are-code/</link>
+		<pubDate>Thu, 11 Jun 2026 16:20:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=105</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Dotfiles repositories collapse under their own install scripts. A Makefile and GNU Stow replace all of it with something you can read in one screen.</p>
+
+<h2>1. One directory per package</h2>
+
+<p>Stow treats each top-level directory as a package whose contents mirror the target. <code>nvim/.config/nvim/init.lua</code> symlinks to <code>~/.config/nvim/init.lua</code> with no configuration at all.</p>
+
+<h2>2. A Makefile as the interface</h2>
+
+<pre><code>PACKAGES := zsh nvim git tmux
+
+install:
+	stow --target=$(HOME) $(PACKAGES)
+
+uninstall:
+	stow --delete --target=$(HOME) $(PACKAGES)
+
+.PHONY: install uninstall</code></pre>
+
+<h2>3. Machine-specific overrides</h2>
+
+<p>Keep a <code>host/</code> package per machine and add it to <code>PACKAGES</code> conditionally. Shared configuration stays shared; the laptop keeps its own display scaling.</p>
+
+<h2>4. Test the uninstall path</h2>
+
+<p>Run <code>make uninstall &amp;&amp; make install</code> on a fresh container before trusting it. The failure mode of a dotfiles repository is always discovered on a new machine at the worst possible moment.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Managing dotfiles with GNU Make and Stow.]]></excerpt:encoded>
+		<wp:post_id>105</wp:post_id>
+		<wp:post_date><![CDATA[2026-06-11 16:20:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-06-11 16:20:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-06-11 16:20:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-06-11 16:20:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[dotfiles-are-code]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="bash"><![CDATA[bash]]></category>
+		<category domain="post_tag" nicename="bash"><![CDATA[bash]]></category>
+		<category domain="post_tag" nicename="arch"><![CDATA[arch]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wplinux_file_ext]]></wp:meta_key>
+			<wp:meta_value><![CDATA[mk]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[io_uring vs epoll]]></title>
+		<link>https://example.com/io_uring-vs-epoll/</link>
+		<pubDate>Fri, 22 May 2026 13:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=106</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>I ran both models against one hundred thousand idle-ish connections with a small periodic write, on the same kernel and the same hardware, to see where the syscall savings actually show up.</p>
+
+<h2>1. The setup</h2>
+
+<ul>
+<li>Single socket, 16 cores pinned, hyperthreading off.</li>
+<li>100k connections, 64-byte messages, one message per connection per second.</li>
+<li>Measurements taken after a five minute warm-up, cgroup memory limit fixed.</li>
+</ul>
+
+<h2>2. What epoll costs</h2>
+
+<p>epoll is cheap to wait on and expensive to act on. Every readiness notification is followed by a syscall to actually move the bytes, so throughput scales with syscall count, not with events.</p>
+
+<pre><code>epoll_wait(4, events, 4096, -1) = 512
+read(37, "...", 64)             = 64
+read(41, "...", 64)             = 64</code></pre>
+
+<h2>3. What io_uring changes</h2>
+
+<p>io_uring submits and completes in shared ring buffers, so a batch of reads becomes one submission rather than one syscall each. With <code>IORING_SETUP_SQPOLL</code> the submission syscall disappears entirely in the steady state.</p>
+
+<h2>4. Numbers</h2>
+
+<p>At this connection count io_uring cut CPU time per message by roughly forty percent, and the tail latency gap widened as batch size grew. Below a few thousand connections the two were indistinguishable — the ring bookkeeping costs as much as the syscalls it removes.</p>
+
+<h2>5. When to switch</h2>
+
+<p>Switch when you are syscall-bound and you can batch. If your workload is one request per wakeup, epoll remains simpler and just as fast.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Benchmarking io_uring against epoll on 100k connections.]]></excerpt:encoded>
+		<wp:post_id>106</wp:post_id>
+		<wp:post_date><![CDATA[2026-05-22 13:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-05-22 13:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-05-22 13:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-05-22 13:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[io_uring-vs-epoll]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="kernel"><![CDATA[kernel]]></category>
+		<category domain="category" nicename="network"><![CDATA[network]]></category>
+		<category domain="post_tag" nicename="kernel"><![CDATA[kernel]]></category>
+		<category domain="post_tag" nicename="network"><![CDATA[network]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wplinux_file_ext]]></wp:meta_key>
+			<wp:meta_value><![CDATA[c]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[Writing an eBPF probe with bpftrace]]></title>
+		<link>https://example.com/writing-an-ebpf-probe-with-bpftrace/</link>
+		<pubDate>Wed, 05 Aug 2026 08:40:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=107</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>bpftrace is the shortest path from a question about a running kernel to an answer. No module to build, no reboot, no printk. The program is compiled to BPF bytecode, verified, and attached to a tracepoint while the machine keeps serving traffic.</p>
+
+<p>Start by finding out what you are allowed to ask:</p>
+
+<pre><code>sudo bpftrace -l 'tracepoint:syscalls:sys_enter_open*'
+tracepoint:syscalls:sys_enter_open
+tracepoint:syscalls:sys_enter_openat
+tracepoint:syscalls:sys_enter_openat2</code></pre>
+
+<h2>1. A histogram in one line</h2>
+
+<p>The question that comes up most often is "how long does this syscall actually take". A pair of probes and a built-in map answers it:</p>
+
+<pre><code>sudo bpftrace -e '
+  tracepoint:syscalls:sys_enter_openat { @start[tid] = nsecs; }
+  tracepoint:syscalls:sys_exit_openat /@start[tid]/ {
+    @us = hist((nsecs - @start[tid]) / 1000);
+    delete(@start[tid]);
+  }'</code></pre>
+
+<p>The output is a log2 histogram per bucket. What you are looking for is not the average — it is the tail. A p99 three orders of magnitude above the median usually means a filesystem waiting on something else.</p>
+
+<h2>2. Filter before you aggregate</h2>
+
+<p>Predicates run in the kernel, so filtering there costs nothing on the userspace side. Attach to a single process rather than the whole machine:</p>
+
+<pre><code>sudo bpftrace -e '
+  tracepoint:syscalls:sys_enter_write /comm == "nginx"/ {
+    @bytes = sum(args-&gt;count);
+  }'</code></pre>
+
+<h2>3. Know what it costs</h2>
+
+<p>A probe on a hot path is not free. Attaching to <code>sys_enter_write</code> across a busy web server adds a measurable percentage to system time. Scope by process, run the probe for thirty seconds, and detach. Leaving instrumentation attached indefinitely is how tracing becomes the problem it was meant to diagnose.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[One-liners that answer questions strace cannot, without patching anything.]]></excerpt:encoded>
+		<wp:post_id>301</wp:post_id>
+		<wp:post_date><![CDATA[2026-08-05 08:40:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-08-05 08:40:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-08-05 08:40:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-08-05 08:40:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[writing-an-ebpf-probe-with-bpftrace]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="kernel"><![CDATA[kernel]]></category>
+		<category domain="post_tag" nicename="kernel"><![CDATA[kernel]]></category>
+		<category domain="post_tag" nicename="perf"><![CDATA[perf]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wplinux_file_ext]]></wp:meta_key>
+			<wp:meta_value><![CDATA[.bt]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[Scheduler tuning for latency-sensitive workloads]]></title>
+		<link>https://example.com/scheduler-tuning-for-latency-sensitive-workloads/</link>
+		<pubDate>Tue, 28 Jul 2026 11:05:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=108</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Most scheduler tuning advice on the internet is cargo cult. Numbers get copied between blog posts until nobody remembers which kernel version they applied to. Here is the short version: measure first, and touch three things at most.</p>
+
+<h2>1. Find out whether you are actually waiting on the CPU</h2>
+
+<p>Pressure Stall Information answers this directly, and it takes one file read:</p>
+
+<pre><code>cat /proc/pressure/cpu
+some avg10=0.42 avg60=0.38 total=9182736</code></pre>
+
+<p>If <code>avg10</code> sits near zero while your service still misses its latency budget, the scheduler is not your problem. Look at I/O or at a lock.</p>
+
+<h2>2. Isolation beats tuning</h2>
+
+<p>The single most effective change for a latency-sensitive process is giving it CPUs nobody else can use. Not a priority — a reservation:</p>
+
+<pre><code># reserve cores 2-3 for one service
+sudo systemctl set-property api.service AllowedCPUs=2-3
+sudo systemctl set-property system.slice AllowedCPUs=0-1</code></pre>
+
+<p>Two lines, no kernel command line changes, and it survives a reboot because it is declarative.</p>
+
+<h2>3. The knobs worth knowing</h2>
+
+<ul>
+<li><strong>sched_min_granularity_ns</strong> — the floor on a timeslice. Raising it favours throughput and hurts interactivity.</li>
+<li><strong>sched_wakeup_granularity_ns</strong> — how much better a waking task must be before it preempts. Lower is more responsive and more context switches.</li>
+<li><strong>sched_migration_cost_ns</strong> — how long a task is considered cache-hot. Raise it if perf shows migrations dominating.</li>
+</ul>
+
+<p>Change one, run the workload, and record the p99 with the value in the commit message. A tuning change without a before-and-after number is a guess that outlived the person who made it.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[What the scheduler knobs really do, and which ones are worth touching.]]></excerpt:encoded>
+		<wp:post_id>302</wp:post_id>
+		<wp:post_date><![CDATA[2026-07-28 11:05:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-07-28 11:05:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-07-28 11:05:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-07-28 11:05:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[scheduler-tuning-for-latency-sensitive-workloads]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="kernel"><![CDATA[kernel]]></category>
+		<category domain="post_tag" nicename="kernel"><![CDATA[kernel]]></category>
+		<category domain="post_tag" nicename="perf"><![CDATA[perf]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wplinux_file_ext]]></wp:meta_key>
+			<wp:meta_value><![CDATA[.conf]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[Building a minimal initramfs by hand]]></title>
+		<link>https://example.com/building-a-minimal-initramfs-by-hand/</link>
+		<pubDate>Tue, 21 Jul 2026 07:55:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=109</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>An initramfs is a cpio archive the kernel unpacks into a tmpfs and then executes <code>/init</code> from. That is the entire contract. Every generator — dracut, mkinitcpio, initramfs-tools — is a program that writes files into a directory and runs cpio over it.</p>
+
+<h2>1. The smallest thing that boots</h2>
+
+<pre><code>mkdir -p initramfs/{bin,dev,proc,sys,new_root}
+cp /usr/bin/busybox initramfs/bin/
+cat &gt; initramfs/init &lt;&lt;'EOF'
+#!/bin/busybox sh
+/bin/busybox --install -s /bin
+mount -t proc none /proc
+mount -t sysfs none /sys
+mount -o ro /dev/sda2 /new_root
+exec switch_root /new_root /sbin/init
+EOF
+chmod +x initramfs/init</code></pre>
+
+<p>Pack it the way the kernel expects:</p>
+
+<pre><code>cd initramfs
+find . | cpio -o -H newc | zstd -19 &gt; /boot/initramfs-minimal.img</code></pre>
+
+<h2>2. Why bother</h2>
+
+<p>Because a hand-written init is auditable. A generated initramfs on a stock install carries drivers for hardware you do not own, a plymouth theme, and a shell you never invoke. On an appliance image, dropping to the twelve lines above cut unpack time from 900ms to under 200ms and removed most of what was in the image.</p>
+
+<h2>3. Where it goes wrong</h2>
+
+<p>Two failures account for nearly everything. The first is a missing module: if the root filesystem driver is built as a module rather than into the kernel, it has to be copied in and loaded before the mount. The second is a dynamically linked binary without its loader — check with <code>ldd</code> before packing, or use a static busybox and stop thinking about it.</p>
+
+<p>Keep a known-good entry in the bootloader. Testing an initramfs without a fallback is how a five-minute experiment becomes an evening with a live USB.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Forty lines of shell, one cpio archive, and a boot that takes 200ms.]]></excerpt:encoded>
+		<wp:post_id>303</wp:post_id>
+		<wp:post_date><![CDATA[2026-07-21 07:55:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-07-21 07:55:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-07-21 07:55:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-07-21 07:55:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[building-a-minimal-initramfs-by-hand]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="kernel"><![CDATA[kernel]]></category>
+		<category domain="post_tag" nicename="kernel"><![CDATA[kernel]]></category>
+		<category domain="post_tag" nicename="arch"><![CDATA[arch]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wplinux_file_ext]]></wp:meta_key>
+			<wp:meta_value><![CDATA[.sh]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[Signing and loading out-of-tree modules]]></title>
+		<link>https://example.com/signing-and-loading-out-of-tree-modules/</link>
+		<pubDate>Tue, 30 Jun 2026 14:20:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=110</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>With Secure Boot enabled and lockdown active, the kernel refuses to load a module it cannot verify. The usual response is to turn Secure Boot off. The better response is to enrol your own key, which takes about ten minutes and keeps the guarantee intact.</p>
+
+<h2>1. Generate a Machine Owner Key</h2>
+
+<pre><code>openssl req -new -x509 -newkey rsa:2048 -nodes -days 3650 \
+  -subj "/CN=Local module signing/" \
+  -keyout MOK.priv -outform DER -out MOK.der
+
+sudo mokutil --import MOK.der</code></pre>
+
+<p><code>mokutil</code> asks for a one-time password and the enrolment happens in the firmware on the next boot, in a blue screen that appears before the bootloader. That interactive step is deliberate: it is what stops a compromised userspace from enrolling a key by itself.</p>
+
+<h2>2. Sign the module</h2>
+
+<pre><code>KDIR=/usr/lib/modules/$(uname -r)/build
+sudo "$KDIR/scripts/sign-file" sha256 MOK.priv MOK.der ./mydriver.ko
+modinfo ./mydriver.ko | grep -E 'signer|sig_key'</code></pre>
+
+<p>Verify before loading. <code>modinfo</code> printing a signer line is the difference between a module that will load and a support ticket.</p>
+
+<h2>3. Automate it or it will rot</h2>
+
+<p>Every kernel update rebuilds out-of-tree modules through DKMS, and an unsigned rebuild fails to load at the worst possible time. Point DKMS at the key once:</p>
+
+<pre><code># /etc/dkms/framework.conf
+mok_signing_key=/root/mok/MOK.priv
+mok_certificate=/root/mok/MOK.der</code></pre>
+
+<p>Keep the private key readable only by root, and off any machine you do not control. A signing key that lives in a dotfiles repository is worse than no Secure Boot at all, because it looks like security.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Secure Boot does not have to mean giving up on out-of-tree drivers.]]></excerpt:encoded>
+		<wp:post_id>304</wp:post_id>
+		<wp:post_date><![CDATA[2026-06-30 14:20:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-06-30 14:20:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-07-02 09:10:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-07-02 09:10:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[signing-and-loading-out-of-tree-modules]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="kernel"><![CDATA[kernel]]></category>
+		<category domain="category" nicename="security"><![CDATA[security]]></category>
+		<category domain="post_tag" nicename="kernel"><![CDATA[kernel]]></category>
+		<category domain="post_tag" nicename="security"><![CDATA[security]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wplinux_file_ext]]></wp:meta_key>
+			<wp:meta_value><![CDATA[.ko]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[Bash strict mode is not enough]]></title>
+		<link>https://example.com/bash-strict-mode-is-not-enough/</link>
+		<pubDate>Sun, 02 Aug 2026 10:30:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=111</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Every serious shell script starts with the same three lines, and most of the people who write them could not say what the third one does. Strict mode is worth having. It is not worth trusting.</p>
+
+<pre><code>set -euo pipefail
+IFS=$'\n\t'</code></pre>
+
+<h2>1. What -e does not catch</h2>
+
+<p><code>errexit</code> is suspended inside any command that is part of a condition. This script exits zero, prints nothing useful, and looks fine in CI:</p>
+
+<pre><code>set -e
+check() { grep -q pattern missing-file; echo "checked"; }
+if check; then echo "ok"; fi   # grep fails, function keeps going</code></pre>
+
+<p>The moment a function is called in a conditional context, every command inside it loses <code>-e</code>. This is documented behaviour and it surprises people every time.</p>
+
+<h2>2. Unset variables are a weaker guarantee than they look</h2>
+
+<p><code>-u</code> catches <code>$TYPO</code>, but not an empty value from a command that failed quietly. If <code>DIR=$(find_root)</code> returns an empty string, then <code>rm -rf "$DIR/build"</code> is aimed at <code>/build</code>. Check the value, not just its existence:</p>
+
+<pre><code>: "${DIR:?find_root returned nothing}"</code></pre>
+
+<h2>3. What actually helps</h2>
+
+<ul>
+<li>Run <strong>shellcheck</strong> in CI and fix its findings rather than silencing them.</li>
+<li>Quote every expansion. There is no exception worth the argument.</li>
+<li>Check exit codes explicitly at the points that matter, instead of hoping <code>-e</code> covers them.</li>
+<li>Write the destructive operation as a function with a dry-run mode, and default to the dry run.</li>
+</ul>
+
+<p>Strict mode is a seatbelt. It is not a reason to drive into a wall and find out.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[set -euo pipefail buys less than people think. What it misses, and what to do instead.]]></excerpt:encoded>
+		<wp:post_id>305</wp:post_id>
+		<wp:post_date><![CDATA[2026-08-02 10:30:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-08-02 10:30:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-08-02 10:30:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-08-02 10:30:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[bash-strict-mode-is-not-enough]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="bash"><![CDATA[bash]]></category>
+		<category domain="post_tag" nicename="bash"><![CDATA[bash]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wplinux_file_ext]]></wp:meta_key>
+			<wp:meta_value><![CDATA[.sh]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[Parameter expansion worth memorising]]></title>
+		<link>https://example.com/parameter-expansion-worth-memorising/</link>
+		<pubDate>Tue, 14 Jul 2026 09:15:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=112</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Every fork costs about a millisecond. In a loop over ten thousand filenames, replacing <code>basename</code> with parameter expansion is the difference between a script that finishes and one you cancel. More importantly, the expansion is easier to read once you know it.</p>
+
+<h2>1. Trimming</h2>
+
+<pre><code>path=/var/log/nginx/access.log
+
+echo "${path##*/}"    # access.log      — longest match from the front
+echo "${path%/*}"     # /var/log/nginx  — shortest match from the back
+echo "${path##*.}"    # log
+echo "${path%.*}"     # /var/log/nginx/access</code></pre>
+
+<p>One <code>#</code> or <code>%</code> is a short match, two is greedy. The symbols sit either side of the dollar sign on a keyboard, which is the mnemonic that finally made it stick for me.</p>
+
+<h2>2. Defaults and assertions</h2>
+
+<pre><code>: "${PORT:=8080}"        # assign if unset or empty
+: "${TOKEN:?is required}" # abort with a message
+echo "${DEBUG:-off}"      # use a fallback without assigning</code></pre>
+
+<h2>3. Substitution and case</h2>
+
+<pre><code>name=deploy-prod-api
+echo "${name//-/_}"   # deploy_prod_api — replace all
+echo "${name/-/_}"    # deploy_prod-api — replace first
+echo "${name^^}"      # DEPLOY-PROD-API
+echo "${#name}"       # 15</code></pre>
+
+<h2>4. Where it stops</h2>
+
+<p>Parameter expansion has no regular expressions, only globs. The moment you need a capture group, reach for <code>[[ $var =~ re ]]</code> and read <code>BASH_REMATCH</code>, or accept the fork and use sed. Bending a glob into doing a regex's job produces the kind of line that nobody, including its author, can modify six months later.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Nine forms that replace a pipeline to sed, awk or basename.]]></excerpt:encoded>
+		<wp:post_id>306</wp:post_id>
+		<wp:post_date><![CDATA[2026-07-14 09:15:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-07-14 09:15:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-07-14 09:15:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-07-14 09:15:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[parameter-expansion-worth-memorising]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="bash"><![CDATA[bash]]></category>
+		<category domain="post_tag" nicename="bash"><![CDATA[bash]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wplinux_file_ext]]></wp:meta_key>
+			<wp:meta_value><![CDATA[.sh]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[Testing shell scripts with bats]]></title>
+		<link>https://example.com/testing-shell-scripts-with-bats/</link>
+		<pubDate>Thu, 18 Jun 2026 13:45:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=113</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>The scripts nobody tests are the ones that run as root on every machine in the fleet. bats is a test runner written in bash, so there is no new language to learn and no runtime to install beyond the shell already there.</p>
+
+<h2>1. A test is a function with a name</h2>
+
+<pre><code>#!/usr/bin/env bats
+
+setup() {
+  load '../lib/deploy.sh'
+  TMP="$(mktemp -d)"
+}
+
+teardown() {
+  rm -rf "$TMP"
+}
+
+@test "version_from_tag strips the v prefix" {
+  run version_from_tag "v1.4.2"
+  [ "$status" -eq 0 ]
+  [ "$output" = "1.4.2" ]
+}
+
+@test "version_from_tag rejects a bare number" {
+  run version_from_tag "1.4.2"
+  [ "$status" -ne 0 ]
+}</code></pre>
+
+<p><code>run</code> captures status and output instead of letting a non-zero exit abort the test. That single helper is most of what bats provides.</p>
+
+<h2>2. Structure the script so it can be tested</h2>
+
+<p>A script that does its work at the top level cannot be sourced. Put the logic in functions and guard the entry point:</p>
+
+<pre><code>main() { ... }
+
+if [[ "${BASH_SOURCE[0]}" == "${0}" ]]; then
+  main "$@"
+fi</code></pre>
+
+<p>Now the test file can source it and call individual functions without triggering a deployment.</p>
+
+<h2>3. Test the dangerous paths first</h2>
+
+<p>Not the happy path — the argument parsing, the path construction, and anything that builds a string later passed to <code>rm</code>. Those are where the outages live. A test that asserts <code>build_target_dir ""</code> fails loudly is worth more than twenty tests of a formatting helper.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Shell is code. Code that deploys things deserves tests.]]></excerpt:encoded>
+		<wp:post_id>307</wp:post_id>
+		<wp:post_date><![CDATA[2026-06-18 13:45:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-06-18 13:45:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-06-18 13:45:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-06-18 13:45:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[testing-shell-scripts-with-bats]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="bash"><![CDATA[bash]]></category>
+		<category domain="post_tag" nicename="bash"><![CDATA[bash]]></category>
+		<category domain="post_tag" nicename="git"><![CDATA[git]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wplinux_file_ext]]></wp:meta_key>
+			<wp:meta_value><![CDATA[.bats]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[Traps, signals and cleanup that actually runs]]></title>
+		<link>https://example.com/traps-signals-and-cleanup-that-actually-runs/</link>
+		<pubDate>Fri, 29 May 2026 16:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=114</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>A script that creates a temporary directory and deletes it on the last line is a script that leaks a temporary directory. Anything between the two lines — a failure, a Ctrl-C, a systemd stop — skips the cleanup entirely.</p>
+
+<h2>1. One trap, set immediately</h2>
+
+<pre><code>TMP="$(mktemp -d)"
+cleanup() {
+  rm -rf "$TMP"
+}
+trap cleanup EXIT</code></pre>
+
+<p><code>EXIT</code> fires on a normal exit, on an error under <code>set -e</code>, and after an interrupt handler returns. Set it on the line after the resource is created, never later.</p>
+
+<h2>2. What EXIT does not cover</h2>
+
+<p><code>SIGKILL</code> cannot be trapped, by design. So the cleanup must also be idempotent and, for anything that matters, recoverable from outside the script: a stale lock file needs an owner PID inside it so the next run can tell a crash from a peer.</p>
+
+<pre><code>trap 'cleanup; exit 130' INT
+trap 'cleanup; exit 143' TERM</code></pre>
+
+<p>Handling <code>INT</code> and <code>TERM</code> explicitly preserves the conventional exit codes, which matters when a supervisor is deciding whether to restart you.</p>
+
+<h2>3. Under systemd</h2>
+
+<p>A unit gets <code>SIGTERM</code>, then <code>SIGKILL</code> after <code>TimeoutStopSec</code>. If cleanup takes longer than that, it does not finish. Say so in the unit rather than hoping:</p>
+
+<pre><code>[Service]
+ExecStart=/usr/local/bin/sync-archive
+TimeoutStopSec=90
+KillMode=mixed</code></pre>
+
+<p><code>KillMode=mixed</code> sends the term signal to the main process only, giving the script the chance to shut its children down in order. The default kills the whole cgroup at once, which is exactly what a careful trap handler is trying to avoid.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Temporary directories that survive a kill, and why EXIT is not always enough.]]></excerpt:encoded>
+		<wp:post_id>308</wp:post_id>
+		<wp:post_date><![CDATA[2026-05-29 16:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-05-29 16:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-05-29 16:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-05-29 16:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[traps-signals-and-cleanup-that-actually-runs]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="bash"><![CDATA[bash]]></category>
+		<category domain="post_tag" nicename="bash"><![CDATA[bash]]></category>
+		<category domain="post_tag" nicename="systemd"><![CDATA[systemd]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wplinux_file_ext]]></wp:meta_key>
+			<wp:meta_value><![CDATA[.sh]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[Installing Arch without archinstall]]></title>
+		<link>https://example.com/installing-arch-without-archinstall/</link>
+		<pubDate>Sat, 08 Aug 2026 08:05:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=115</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>The guided installer is fine. It is also a black box, and the first time something breaks you will be reading the wiki page you skipped. The manual install is not hard — it is a partition table, a filesystem, a chroot and a bootloader.</p>
+
+<h2>1. Disk and filesystem</h2>
+
+<pre><code>sgdisk --clear \
+  --new=1:0:+1G   --typecode=1:ef00 \
+  --new=2:0:0     --typecode=2:8300 /dev/nvme0n1
+
+mkfs.fat -F32 /dev/nvme0n1p1
+mkfs.ext4 /dev/nvme0n1p2
+mount /dev/nvme0n1p2 /mnt
+mount --mkdir /dev/nvme0n1p1 /mnt/boot</code></pre>
+
+<h2>2. Base system</h2>
+
+<pre><code>pacstrap -K /mnt base linux linux-firmware sudo vim
+genfstab -U /mnt &gt;&gt; /mnt/etc/fstab
+arch-chroot /mnt</code></pre>
+
+<p><code>genfstab -U</code> writes UUIDs rather than device paths. Skip the <code>-U</code> and the first time a disk enumerates differently the machine will not boot.</p>
+
+<h2>3. Inside the chroot</h2>
+
+<pre><code>ln -sf /usr/share/zoneinfo/Europe/Amsterdam /etc/localtime
+hwclock --systohc
+echo 'en_US.UTF-8 UTF-8' &gt;&gt; /etc/locale.gen
+locale-gen
+echo 'workstation' &gt; /etc/hostname
+passwd
+bootctl install</code></pre>
+
+<p>Then a loader entry, which is four lines and the part people get wrong:</p>
+
+<pre><code># /boot/loader/entries/arch.conf
+title   Arch Linux
+linux   /vmlinuz-linux
+initrd  /initramfs-linux.img
+options root=UUID=... rw</code></pre>
+
+<h2>4. Before you reboot</h2>
+
+<p>Install and enable networking inside the chroot. Rebooting into a system with no <code>dhcpcd</code>, no <code>iwd</code> and no way to fetch either is the classic first-install mistake, and it costs a second pass with the USB stick.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[The manual install is forty minutes and teaches you what the installer hides.]]></excerpt:encoded>
+		<wp:post_id>309</wp:post_id>
+		<wp:post_date><![CDATA[2026-08-08 08:05:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-08-08 08:05:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-08-08 08:05:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-08-08 08:05:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[installing-arch-without-archinstall]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="arch"><![CDATA[arch]]></category>
+		<category domain="post_tag" nicename="arch"><![CDATA[arch]]></category>
+		<category domain="post_tag" nicename="pacman"><![CDATA[pacman]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wplinux_file_ext]]></wp:meta_key>
+			<wp:meta_value><![CDATA[.md]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[Pacman hooks for reproducible systems]]></title>
+		<link>https://example.com/pacman-hooks-for-reproducible-systems/</link>
+		<pubDate>Thu, 09 Jul 2026 15:30:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=116</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>A pacman hook is an ini file in <code>/etc/pacman.d/hooks/</code> that runs a command when a transaction touches something you care about. They are the cleanest extension point in the package manager, and almost nobody uses them.</p>
+
+<h2>1. Snapshot before every upgrade</h2>
+
+<pre><code># /etc/pacman.d/hooks/00-btrfs-snapshot.hook
+[Trigger]
+Operation = Upgrade
+Operation = Remove
+Type = Package
+Target = *
+
+[Action]
+Description = Snapshotting root before transaction...
+When = PreTransaction
+Exec = /usr/bin/btrfs subvolume snapshot -r / /.snapshots/pre-pacman
+AbortOnFail</code></pre>
+
+<p><code>AbortOnFail</code> is the important line: if the snapshot fails, the upgrade does not proceed. A rollback plan that silently stops existing is not a rollback plan.</p>
+
+<h2>2. React to what actually changed</h2>
+
+<p>Triggers match paths as well as package names, so a hook can fire only when a specific file is touched:</p>
+
+<pre><code>[Trigger]
+Operation = Upgrade
+Type = Path
+Target = usr/lib/modules/*/vmlinuz
+
+[Action]
+When = PostTransaction
+Exec = /usr/local/bin/rebuild-dkms-and-sign</code></pre>
+
+<h2>3. Keep them boring</h2>
+
+<p>Hooks run as root, in the middle of a transaction, with the package database locked. A hook that calls the network can hang an upgrade indefinitely; one that itself calls pacman deadlocks. Keep the command local, fast and idempotent, and log to the journal so there is something to read when an upgrade takes ninety seconds longer than expected.</p>
+
+<p>Kept small, three or four hooks turn a rolling-release machine into something you can upgrade on a Friday.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Snapshot before an upgrade, rebuild what needs rebuilding, and never remember to do it.]]></excerpt:encoded>
+		<wp:post_id>310</wp:post_id>
+		<wp:post_date><![CDATA[2026-07-09 15:30:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-07-09 15:30:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-07-09 15:30:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-07-09 15:30:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[pacman-hooks-for-reproducible-systems]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="arch"><![CDATA[arch]]></category>
+		<category domain="post_tag" nicename="arch"><![CDATA[arch]]></category>
+		<category domain="post_tag" nicename="pacman"><![CDATA[pacman]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wplinux_file_ext]]></wp:meta_key>
+			<wp:meta_value><![CDATA[.hook]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[Rolling release without breakage]]></title>
+		<link>https://example.com/rolling-release-without-breakage/</link>
+		<pubDate>Thu, 11 Jun 2026 10:50:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=117</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Arch has a reputation for breaking. In practice, almost every broken system I have been asked to look at broke for one of a handful of reasons, all avoidable.</p>
+
+<h2>1. Never partially upgrade</h2>
+
+<p><code>pacman -Sy package</code> is the single most reliable way to destroy an install. It refreshes the database and installs one package against libraries that have not moved. There is exactly one correct upgrade command:</p>
+
+<pre><code>sudo pacman -Syu</code></pre>
+
+<h2>2. Read the news before a big one</h2>
+
+<p>Manual interventions are announced. A one-line check is enough to avoid the two that matter each year:</p>
+
+<pre><code>curl -s 'https://archlinux.org/feeds/news/' | grep -o '&lt;title&gt;[^&lt;]*' | head -5</code></pre>
+
+<h2>3. Handle pacnew files the same week</h2>
+
+<pre><code>sudo pacdiff -s</code></pre>
+
+<p>A <code>.pacnew</code> left for six months becomes a config divergence nobody can reconstruct. Deal with them while the change is still in your head.</p>
+
+<h2>4. Keep a cache, keep a snapshot</h2>
+
+<p><code>paccache -rk2</code> keeps two versions of every package, which is a downgrade path that does not need the network. Combined with a pre-transaction snapshot, recovery from a bad upgrade is a reboot rather than a reinstall.</p>
+
+<h2>5. Fewer AUR packages than you think you need</h2>
+
+<p>Every AUR package is a build script maintained by one person. They are the first thing to break after a major library bump. Audit the list quarterly and drop anything you have not run in that time.</p>
+
+<h2>6. Know how to chroot in</h2>
+
+<p>Practise it once while nothing is wrong: boot the USB, <code>mount</code>, <code>arch-chroot /mnt</code>, fix, exit, reboot. Ten minutes of rehearsal turns an unbootable machine from a crisis into a chore.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Six habits that make a rolling distribution boring in the way you want.]]></excerpt:encoded>
+		<wp:post_id>311</wp:post_id>
+		<wp:post_date><![CDATA[2026-06-11 10:50:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-06-11 10:50:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-06-13 08:20:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-06-13 08:20:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[rolling-release-without-breakage]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="arch"><![CDATA[arch]]></category>
+		<category domain="post_tag" nicename="arch"><![CDATA[arch]]></category>
+		<category domain="post_tag" nicename="pacman"><![CDATA[pacman]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wplinux_file_ext]]></wp:meta_key>
+			<wp:meta_value><![CDATA[.md]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[Wayland on Arch: the honest state]]></title>
+		<link>https://example.com/wayland-on-arch-the-honest-state/</link>
+		<pubDate>Wed, 20 May 2026 12:10:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=118</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Wayland is the default on most desktops now, and the remaining rough edges are specific enough to list. This is what a daily-driver setup looks like after a year, without the evangelism.</p>
+
+<h2>1. What is genuinely better</h2>
+
+<p>Per-monitor fractional scaling that works, no tearing without a compositor hack, and input handling that does not fall apart under load. Mixed-DPI setups in particular went from painful to unremarkable.</p>
+
+<h2>2. What still needs care</h2>
+
+<ul>
+<li><strong>Screen sharing</strong> works through xdg-desktop-portal. Install the portal that matches your compositor, or the picker never appears.</li>
+<li><strong>Clipboard managers</strong> need <code>wl-clipboard</code>. Anything expecting X selections sees nothing.</li>
+<li><strong>Global hotkeys</strong> for non-focused applications are deliberately unavailable. Bind them in the compositor instead.</li>
+<li><strong>Remote X11 forwarding</strong> over SSH still requires Xwayland, which is fine but worth knowing before a debugging session.</li>
+</ul>
+
+<h2>3. The environment variables that matter</h2>
+
+<pre><code># ~/.config/environment.d/wayland.conf
+ELECTRON_OZONE_PLATFORM_HINT=auto
+MOZ_ENABLE_WAYLAND=1
+QT_QPA_PLATFORM=wayland;xcb</code></pre>
+
+<p>The Qt fallback to <code>xcb</code> is intentional: a handful of applications still crash on the Wayland backend, and a semicolon costs less than a bug report.</p>
+
+<h2>4. How to tell what you are running</h2>
+
+<pre><code>echo "$XDG_SESSION_TYPE"
+xlsclients   # anything listed is running through Xwayland</code></pre>
+
+<p>Most surprises come from an application quietly using Xwayland while you assume otherwise. Check before blaming the compositor.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[What works, what does not, and which workarounds are worth keeping.]]></excerpt:encoded>
+		<wp:post_id>312</wp:post_id>
+		<wp:post_date><![CDATA[2026-05-20 12:10:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-05-20 12:10:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-05-20 12:10:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-05-20 12:10:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[wayland-on-arch-the-honest-state]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="arch"><![CDATA[arch]]></category>
+		<category domain="post_tag" nicename="arch"><![CDATA[arch]]></category>
+		<category domain="post_tag" nicename="wayland"><![CDATA[wayland]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wplinux_file_ext]]></wp:meta_key>
+			<wp:meta_value><![CDATA[.md]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[nftables rulesets that read like prose]]></title>
+		<link>https://example.com/nftables-rulesets-that-read-like-prose/</link>
+		<pubDate>Sat, 01 Aug 2026 09:25:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=119</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>iptables rules accumulate as an append-only log of past incidents. nftables lets you write the whole policy as one declarative file, load it atomically, and diff it in review.</p>
+
+<h2>1. The shape of a ruleset</h2>
+
+<pre><code>#!/usr/sbin/nft -f
+flush ruleset
+
+table inet filter {
+  set admin_nets {
+    type ipv4_addr
+    flags interval
+    elements = { 10.0.0.0/24, 192.168.10.0/24 }
+  }
+
+  chain input {
+    type filter hook input priority filter; policy drop;
+
+    ct state established,related accept
+    ct state invalid drop
+    iif lo accept
+
+    ip protocol icmp accept
+    ip6 nexthdr icmpv6 accept
+
+    tcp dport 22 ip saddr @admin_nets accept
+    tcp dport { 80, 443 } accept
+
+    limit rate 5/minute log prefix "nft-drop: "
+  }
+}</code></pre>
+
+<h2>2. Why atomic loading matters</h2>
+
+<p>The whole file is applied in one transaction. Either the new policy is live or the old one is untouched — there is no window where half the rules exist, which is the window that iptables scripts historically locked people out in.</p>
+
+<h2>3. Sets instead of repetition</h2>
+
+<p>Named sets can be updated without reloading the ruleset, which makes them the right place for anything dynamic:</p>
+
+<pre><code>nft add element inet filter admin_nets { 203.0.113.7 }
+nft list set inet filter admin_nets</code></pre>
+
+<h2>4. Test before you commit</h2>
+
+<pre><code>sudo nft -c -f /etc/nftables.conf   # check syntax, change nothing</code></pre>
+
+<p>Run that in CI against the file in the repository. A firewall that only gets validated by being applied to production is a firewall that will eventually be validated during an outage.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[One file, named sets, and a firewall you can read a year later.]]></excerpt:encoded>
+		<wp:post_id>313</wp:post_id>
+		<wp:post_date><![CDATA[2026-08-01 09:25:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-08-01 09:25:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-08-01 09:25:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-08-01 09:25:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[nftables-rulesets-that-read-like-prose]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="network"><![CDATA[network]]></category>
+		<category domain="category" nicename="security"><![CDATA[security]]></category>
+		<category domain="post_tag" nicename="network"><![CDATA[network]]></category>
+		<category domain="post_tag" nicename="nftables"><![CDATA[nftables]]></category>
+		<category domain="post_tag" nicename="security"><![CDATA[security]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wplinux_file_ext]]></wp:meta_key>
+			<wp:meta_value><![CDATA[.nft]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[WireGuard as a routed mesh]]></title>
+		<link>https://example.com/wireguard-as-a-routed-mesh/</link>
+		<pubDate>Fri, 17 Jul 2026 14:05:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=120</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>WireGuard has no concept of a connection. It has peers, public keys and allowed IPs, and that last field does double duty as both an access control list and a routing table. Understanding that one detail is most of what it takes to design a working mesh.</p>
+
+<h2>1. One interface, many peers</h2>
+
+<pre><code># /etc/wireguard/wg0.conf
+[Interface]
+Address = 10.10.0.1/24
+ListenPort = 51820
+PrivateKey = &lt;server key&gt;
+
+[Peer]
+# laptop
+PublicKey = &lt;laptop pubkey&gt;
+AllowedIPs = 10.10.0.2/32
+
+[Peer]
+# branch office router
+PublicKey = &lt;router pubkey&gt;
+AllowedIPs = 10.10.0.3/32, 192.168.50.0/24</code></pre>
+
+<p>The second peer advertises a whole subnet behind it. Traffic for <code>192.168.50.0/24</code> is encrypted to that peer and decrypted only if it arrives signed by that key — routing and authorisation in one line.</p>
+
+<h2>2. Turn on forwarding, then stop</h2>
+
+<pre><code>sysctl -w net.ipv4.ip_forward=1
+sysctl -w net.ipv6.conf.all.forwarding=1</code></pre>
+
+<p>No NAT is needed between sites that both have real subnets. Adding masquerade because a tutorial said so is what turns a debuggable network into one where every packet capture shows the wrong source address.</p>
+
+<h2>3. Keepalives are for NAT, not for health</h2>
+
+<pre><code>PersistentKeepalive = 25</code></pre>
+
+<p>Set it on peers behind NAT so the mapping stays open. Setting it everywhere just adds traffic. To check a tunnel, read the handshake age:</p>
+
+<pre><code>sudo wg show wg0 latest-handshakes</code></pre>
+
+<p>Anything older than three minutes on an active peer means the path is broken, whatever the interface state claims.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Point-to-point tunnels scale badly. Route between them instead.]]></excerpt:encoded>
+		<wp:post_id>314</wp:post_id>
+		<wp:post_date><![CDATA[2026-07-17 14:05:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-07-17 14:05:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-07-17 14:05:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-07-17 14:05:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[wireguard-as-a-routed-mesh]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="network"><![CDATA[network]]></category>
+		<category domain="post_tag" nicename="network"><![CDATA[network]]></category>
+		<category domain="post_tag" nicename="security"><![CDATA[security]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wplinux_file_ext]]></wp:meta_key>
+			<wp:meta_value><![CDATA[.conf]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[DNS debugging past dig]]></title>
+		<link>https://example.com/dns-debugging-past-dig/</link>
+		<pubDate>Thu, 25 Jun 2026 11:40:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=121</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>"It is always DNS" is a joke because the failures are rarely in DNS itself. They are in which resolver a program asked, and which cache answered.</p>
+
+<h2>1. Ask the right question first</h2>
+
+<p><code>dig</code> talks to a nameserver directly. Your application talks to the stub resolver in glibc. They can disagree, and when they do, only the second one matters:</p>
+
+<pre><code>dig +short example.com          # asks the server in resolv.conf
+getent hosts example.com        # asks NSS, the way an application does
+resolvectl query example.com    # asks systemd-resolved, with its cache</code></pre>
+
+<p>If <code>dig</code> is right and <code>getent</code> is wrong, the problem is in <code>/etc/nsswitch.conf</code>, in <code>/etc/hosts</code>, or in a resolver cache — not on the authoritative server.</p>
+
+<h2>2. Follow the delegation yourself</h2>
+
+<pre><code>dig +trace example.com</code></pre>
+
+<p>This walks from the root down and shows which nameserver produced the final answer. It is the fastest way to catch a stale delegation, where the parent zone points at a server the child no longer runs.</p>
+
+<h2>3. Inspect the cache instead of guessing at TTLs</h2>
+
+<pre><code>resolvectl statistics
+sudo resolvectl flush-caches</code></pre>
+
+<p>Flush before declaring a change broken, and after declaring it fixed. Half the "propagation" complaints in any incident channel are a local cache holding a record with a TTL somebody set to a day.</p>
+
+<h2>4. Watch it live</h2>
+
+<pre><code>sudo tcpdump -ni any port 53 -c 20</code></pre>
+
+<p>Twenty packets usually settle the argument about who is asking what. If nothing appears at all, the process is not resolving — it has an address cached, or a proxy is answering, and the whole DNS investigation was aimed at the wrong layer.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Resolver order, caching layers and the answers that come from neither.]]></excerpt:encoded>
+		<wp:post_id>315</wp:post_id>
+		<wp:post_date><![CDATA[2026-06-25 11:40:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-06-25 11:40:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-06-25 11:40:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-06-25 11:40:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[dns-debugging-past-dig]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="network"><![CDATA[network]]></category>
+		<category domain="post_tag" nicename="network"><![CDATA[network]]></category>
+		<category domain="post_tag" nicename="dns"><![CDATA[dns]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wplinux_file_ext]]></wp:meta_key>
+			<wp:meta_value><![CDATA[.sh]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[TCP tuning myths]]></title>
+		<link>https://example.com/tcp-tuning-myths/</link>
+		<pubDate>Tue, 12 May 2026 09:55:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=122</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>There is a block of sysctl settings that has been copied between deployment repositories for fifteen years. Most of it was written for kernels that could not autotune, and a good half of it is now either the default or actively unhelpful.</p>
+
+<h2>1. Buffer sizes autotune</h2>
+
+<p><code>net.ipv4.tcp_rmem</code> and <code>tcp_wmem</code> have sensible defaults and scale with the connection. Pinning them to a large fixed value does not make transfers faster; it makes every idle connection expensive and hides real backpressure. Leave them alone unless a measurement says otherwise.</p>
+
+<h2>2. What is still worth setting</h2>
+
+<pre><code># congestion control that handles loss without collapsing
+net.ipv4.tcp_congestion_control = bbr
+net.core.default_qdisc = fq
+
+# accept queue deep enough for burst arrivals
+net.core.somaxconn = 4096
+
+# reuse sockets in TIME_WAIT for outgoing connections
+net.ipv4.tcp_tw_reuse = 1</code></pre>
+
+<p>BBR plus <code>fq</code> is the one change that reliably shows up in a graph, particularly on paths with any loss. <code>somaxconn</code> matters only if the application also raises its own backlog — the smaller of the two wins, and most runtimes default to 128.</p>
+
+<h2>3. What to stop copying</h2>
+
+<ul>
+<li><strong>tcp_tw_recycle</strong> — removed from the kernel years ago, and it broke NAT clients before that.</li>
+<li><strong>tcp_syncookies = 0</strong> — the cookies cost nothing until you are under a SYN flood, at which point they are the reason you stay up.</li>
+<li><strong>Enormous netdev_max_backlog</strong> — usually papering over a single-queue NIC that wants RSS configured instead.</li>
+</ul>
+
+<h2>4. Measure the queue, not the setting</h2>
+
+<pre><code>ss -tin state established | head
+nstat -az TcpExtListenOverflows TcpExtListenDrops</code></pre>
+
+<p>Non-zero listen overflows are a real signal that the accept queue is short. Everything else is a hypothesis until one of these counters moves.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[The sysctl list everyone copies, and which three lines of it still do something.]]></excerpt:encoded>
+		<wp:post_id>316</wp:post_id>
+		<wp:post_date><![CDATA[2026-05-12 09:55:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-05-12 09:55:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-05-12 09:55:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-05-12 09:55:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[tcp-tuning-myths]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="network"><![CDATA[network]]></category>
+		<category domain="post_tag" nicename="network"><![CDATA[network]]></category>
+		<category domain="post_tag" nicename="perf"><![CDATA[perf]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wplinux_file_ext]]></wp:meta_key>
+			<wp:meta_value><![CDATA[.conf]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[SSH certificate authentication]]></title>
+		<link>https://example.com/ssh-certificate-authentication/</link>
+		<pubDate>Fri, 31 Jul 2026 13:20:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=123</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Every fleet reaches a point where <code>authorized_keys</code> files have drifted and nobody can say which key belongs to whom. Certificates fix this: hosts trust one CA, and access is granted by signing a key with an expiry.</p>
+
+<h2>1. Create a CA and trust it</h2>
+
+<pre><code>ssh-keygen -t ed25519 -f user_ca -C 'user CA'
+
+# on every host
+echo "TrustedUserCAKeys /etc/ssh/user_ca.pub" &gt;&gt; /etc/ssh/sshd_config</code></pre>
+
+<h2>2. Sign a key with an expiry</h2>
+
+<pre><code>ssh-keygen -s user_ca -I 'chris@laptop' \
+  -n chris,deploy -V +8h \
+  -O clear -O permit-pty -O permit-agent-forwarding \
+  id_ed25519.pub</code></pre>
+
+<p><code>-V +8h</code> is the whole point. An eight-hour certificate cannot be found on an old laptop two years later and used. <code>-O clear</code> drops every default permission so the ones granted are explicit.</p>
+
+<h2>3. Verify what you issued</h2>
+
+<pre><code>ssh-keygen -L -f id_ed25519-cert.pub</code></pre>
+
+<p>Read the principals and the validity window before handing it over. A certificate with <code>permit-port-forwarding</code> left on is a tunnel into the network that outlives the session it was issued for.</p>
+
+<h2>4. Host certificates too</h2>
+
+<p>The same mechanism removes the "unknown host key" prompt that everyone types <em>yes</em> to without reading. Sign the host keys with a host CA, put <code>@cert-authority * ssh-ed25519 ...</code> in <code>known_hosts</code>, and a genuine man-in-the-middle warning becomes a signal rather than noise.</p>
+
+<h2>5. Revocation</h2>
+
+<p>Short lifetimes are the primary control, but keep a revocation list for the case that cannot wait:</p>
+
+<pre><code>ssh-keygen -k -f revoked_keys -s user_ca id_ed25519.pub
+# sshd_config: RevokedKeys /etc/ssh/revoked_keys</code></pre>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Stop distributing authorized_keys. Sign short-lived certificates instead.]]></excerpt:encoded>
+		<wp:post_id>317</wp:post_id>
+		<wp:post_date><![CDATA[2026-07-31 13:20:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-07-31 13:20:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-07-31 13:20:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-07-31 13:20:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[ssh-certificate-authentication]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="security"><![CDATA[security]]></category>
+		<category domain="post_tag" nicename="security"><![CDATA[security]]></category>
+		<category domain="post_tag" nicename="ssh"><![CDATA[ssh]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wplinux_file_ext]]></wp:meta_key>
+			<wp:meta_value><![CDATA[.conf]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[Hardening systemd units]]></title>
+		<link>https://example.com/hardening-systemd-units/</link>
+		<pubDate>Fri, 03 Jul 2026 10:15:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=124</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>systemd can put a service in a namespace with a read-only filesystem, no network, no new privileges and a syscall filter — all from the unit file. For a service you did not write, this is the cheapest security work available.</p>
+
+<h2>1. Start from the analyser</h2>
+
+<pre><code>systemd-analyze security nginx.service</code></pre>
+
+<p>It scores every unit on the system and lists what is missing. The score is a heuristic, not a target, but it points at the directives worth adding.</p>
+
+<h2>2. The directives that carry most of the weight</h2>
+
+<pre><code>[Service]
+NoNewPrivileges=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectSystem=strict
+ProtectHome=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+SystemCallFilter=@system-service
+SystemCallErrorNumber=EPERM</code></pre>
+
+<p><code>ProtectSystem=strict</code> makes the entire filesystem read-only except <code>/dev</code>, <code>/proc</code> and <code>/sys</code>. Anything the service legitimately writes gets an explicit exception:</p>
+
+<pre><code>ReadWritePaths=/var/lib/myservice /var/log/myservice</code></pre>
+
+<h2>3. Test the sandbox, not just the syntax</h2>
+
+<p>A tightened unit that starts is not a tightened unit that works. Exercise the paths that write files, rotate logs and reload configuration, then read the journal for <code>EPERM</code>. A syscall filter usually fails at the least convenient moment — during a reload, hours after the deploy.</p>
+
+<h2>4. Drop the ones you cannot justify</h2>
+
+<p>Every directive here has a cost in debuggability. If a service needs raw sockets, say so in a comment next to the exception rather than removing the whole line. The unit file is documentation of what the service is allowed to do, and it should read that way.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Ten directives that sandbox a service without touching its code.]]></excerpt:encoded>
+		<wp:post_id>318</wp:post_id>
+		<wp:post_date><![CDATA[2026-07-03 10:15:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-07-03 10:15:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-07-05 17:45:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-07-05 17:45:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[hardening-systemd-units]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="security"><![CDATA[security]]></category>
+		<category domain="post_tag" nicename="security"><![CDATA[security]]></category>
+		<category domain="post_tag" nicename="systemd"><![CDATA[systemd]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wplinux_file_ext]]></wp:meta_key>
+			<wp:meta_value><![CDATA[.service]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[Secrets in shell scripts]]></title>
+		<link>https://example.com/secrets-in-shell-scripts/</link>
+		<pubDate>Fri, 05 Jun 2026 15:35:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=125</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p><code>/proc/&lt;pid&gt;/cmdline</code> is world-readable. Any token passed as an argument is visible to every user on the machine for as long as the process runs, and to anything sampling the process table afterwards.</p>
+
+<h2>1. The failure</h2>
+
+<pre><code>curl -H "Authorization: Bearer $TOKEN" https://api.example.com   # visible in ps</code></pre>
+
+<h2>2. Environment is better, not good</h2>
+
+<p><code>/proc/&lt;pid&gt;/environ</code> is readable by the process owner and root only, which is a real improvement. But the value is inherited by every child, so a debugging tool that dumps its environment on crash takes the token with it.</p>
+
+<h2>3. Prefer a file descriptor or a file</h2>
+
+<pre><code># curl reads the header from a file, never the argv
+curl --config &lt;(printf 'header = "Authorization: Bearer %s"\n' "$TOKEN") \
+     https://api.example.com</code></pre>
+
+<p>Process substitution passes a <code>/dev/fd</code> path. The secret never appears in the argument list and the temporary file never exists on disk.</p>
+
+<h2>4. Let systemd hold it</h2>
+
+<pre><code>[Service]
+LoadCredential=api_token:/etc/myservice/token
+ExecStart=/usr/local/bin/sync</code></pre>
+
+<p>The credential is mounted into a private tmpfs at <code>$CREDENTIALS_DIRECTORY/api_token</code>, readable only by that service, and gone when it stops.</p>
+
+<h2>5. Assume it will leak anyway</h2>
+
+<p>Short expiry and narrow scope do more than any amount of care with file permissions. A token that is valid for an hour and can only read one bucket is a manageable incident. A permanent admin token in a script is the incident.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Everything on the command line is public. Here is where to put it instead.]]></excerpt:encoded>
+		<wp:post_id>319</wp:post_id>
+		<wp:post_date><![CDATA[2026-06-05 15:35:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-06-05 15:35:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-06-05 15:35:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-06-05 15:35:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[secrets-in-shell-scripts]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="security"><![CDATA[security]]></category>
+		<category domain="post_tag" nicename="security"><![CDATA[security]]></category>
+		<category domain="post_tag" nicename="bash"><![CDATA[bash]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wplinux_file_ext]]></wp:meta_key>
+			<wp:meta_value><![CDATA[.sh]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[TLS certificate rotation without downtime]]></title>
+		<link>https://example.com/tls-certificate-rotation-without-downtime/</link>
+		<pubDate>Tue, 28 Apr 2026 09:30:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=126</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Certificate renewal is automated almost everywhere now. Certificate <em>deployment</em> often is not, which is why expiry incidents still happen with a valid certificate sitting on disk.</p>
+
+<h2>1. Reload rather than restart</h2>
+
+<pre><code>sudo nginx -t &amp;&amp; sudo systemctl reload nginx</code></pre>
+
+<p>A reload re-reads the configuration and the certificate files while existing connections finish. A restart drops them. Test the configuration first — <code>reload</code> on a broken config leaves the old workers running and the error only in the log.</p>
+
+<h2>2. Hook the renewal, do not schedule it separately</h2>
+
+<pre><code># /etc/letsencrypt/renewal-hooks/deploy/reload-nginx.sh
+#!/bin/sh
+set -eu
+systemctl reload nginx
+systemctl reload postfix</code></pre>
+
+<p>A deploy hook runs only when a certificate actually changed. A cron job that reloads nightly whether or not anything moved is noise that hides the one night it mattered.</p>
+
+<h2>3. Verify from outside</h2>
+
+<pre><code>echo | openssl s_client -connect example.com:443 -servername example.com 2&gt;/dev/null \
+  | openssl x509 -noout -dates -subject</code></pre>
+
+<p>Read the dates from the socket, not from the file. The two disagree exactly when something is wrong, which is the only time you are looking.</p>
+
+<h2>4. Alert on the served certificate</h2>
+
+<p>Monitor days-to-expiry against what the endpoint presents, per hostname, including the ones behind a load balancer that terminates separately. Alert at fourteen days so there is a working week to fix it, and page at three. An alert that fires on the morning of expiry is a notification, not a warning.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Reload, do not restart — and check what the server is actually serving.]]></excerpt:encoded>
+		<wp:post_id>320</wp:post_id>
+		<wp:post_date><![CDATA[2026-04-28 09:30:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-04-28 09:30:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-04-28 09:30:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-04-28 09:30:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[tls-certificate-rotation-without-downtime]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="security"><![CDATA[security]]></category>
+		<category domain="post_tag" nicename="security"><![CDATA[security]]></category>
+		<category domain="post_tag" nicename="tls"><![CDATA[tls]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wplinux_file_ext]]></wp:meta_key>
+			<wp:meta_value><![CDATA[.sh]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[ZFS snapshots as a backup strategy]]></title>
+		<link>https://example.com/zfs-snapshots-as-a-backup-strategy/</link>
+		<pubDate>Fri, 24 Jul 2026 08:50:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=127</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>A snapshot protects against a mistake. It does not protect against a dead pool, a stolen laptop or a filesystem that corrupts itself. The value of ZFS here is that shipping a snapshot somewhere else is one command and transfers only the changed blocks.</p>
+
+<h2>1. Take them on a schedule</h2>
+
+<pre><code>zfs snapshot -r tank/home@$(date -u +%Y%m%dT%H%M%SZ)
+zfs list -t snapshot -o name,used,refer -s creation | tail -5</code></pre>
+
+<p>Snapshots are nearly free at creation and cost only what diverges afterwards. Hourly for a week, daily for a month, monthly for a year is a policy that fits most workstations without thinking about it again.</p>
+
+<h2>2. Send incrementally</h2>
+
+<pre><code>zfs send -I tank/home@monday tank/home@tuesday \
+  | ssh backup-host zfs recv -F backup/home</code></pre>
+
+<p><code>-I</code> sends every intermediate snapshot between the two, so the receiving side keeps the same history rather than a single flattened state.</p>
+
+<h2>3. Verify the far end</h2>
+
+<pre><code>ssh backup-host zfs list -t snapshot -o name,creation backup/home | tail -3
+zpool status -v backup</code></pre>
+
+<p>A replication job that has been failing quietly for three weeks looks exactly like one that is working, right up until you need it. Check the newest snapshot on the destination, not the exit code of the last run.</p>
+
+<h2>4. Scrub, and read the result</h2>
+
+<pre><code>zpool scrub tank</code></pre>
+
+<p>Monthly on spinning disks, quarterly on flash. The number that matters is the repaired count: non-zero once is a bad block handled correctly, non-zero repeatedly on the same device is a disk telling you it is finished.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Snapshots are not backups until they leave the machine. send and recv make that cheap.]]></excerpt:encoded>
+		<wp:post_id>321</wp:post_id>
+		<wp:post_date><![CDATA[2026-07-24 08:50:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-07-24 08:50:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-07-24 08:50:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-07-24 08:50:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[zfs-snapshots-as-a-backup-strategy]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="storage"><![CDATA[storage]]></category>
+		<category domain="post_tag" nicename="storage"><![CDATA[storage]]></category>
+		<category domain="post_tag" nicename="zfs"><![CDATA[zfs]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wplinux_file_ext]]></wp:meta_key>
+			<wp:meta_value><![CDATA[.sh]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[Btrfs subvolumes and rollback]]></title>
+		<link>https://example.com/btrfs-subvolumes-and-rollback/</link>
+		<pubDate>Sun, 14 Jun 2026 12:25:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=128</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Btrfs rollback only works if the layout was designed for it. Snapshotting a subvolume that contains <code>/var/log</code> and the package cache means rolling back the logs of the failure you are trying to diagnose.</p>
+
+<h2>1. A layout that separates state from system</h2>
+
+<pre><code>btrfs subvolume create /mnt/@
+btrfs subvolume create /mnt/@home
+btrfs subvolume create /mnt/@log
+btrfs subvolume create /mnt/@pkg
+btrfs subvolume create /mnt/@snapshots</code></pre>
+
+<p>Mounted as <code>/</code>, <code>/home</code>, <code>/var/log</code>, <code>/var/cache/pacman/pkg</code> and <code>/.snapshots</code>. Now a root snapshot contains the system and nothing that should survive a rollback independently.</p>
+
+<h2>2. Snapshot before the risky thing</h2>
+
+<pre><code>btrfs subvolume snapshot -r / /.snapshots/pre-upgrade
+btrfs subvolume list -s /</code></pre>
+
+<p>Read-only snapshots cannot be modified in place, which is what makes them trustworthy as a restore point.</p>
+
+<h2>3. Rolling back</h2>
+
+<pre><code># from a live USB or the initramfs shell
+mount -o subvolid=5 /dev/nvme0n1p2 /mnt
+mv /mnt/@ /mnt/@broken
+btrfs subvolume snapshot /mnt/.snapshots/pre-upgrade /mnt/@</code></pre>
+
+<p>Keep <code>@broken</code> until the machine is confirmed healthy, then delete it. It is the only copy of the state you would need to work out what actually went wrong.</p>
+
+<h2>4. Maintenance nobody mentions</h2>
+
+<pre><code>btrfs scrub start /
+btrfs filesystem usage /
+btrfs balance start -dusage=50 /</code></pre>
+
+<p>A filesystem that reports free space while refusing writes is almost always unbalanced allocation, not a full disk. Run a filtered balance before believing <code>df</code>.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[A layout that makes rolling back an upgrade a three-command operation.]]></excerpt:encoded>
+		<wp:post_id>322</wp:post_id>
+		<wp:post_date><![CDATA[2026-06-14 12:25:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-06-14 12:25:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-06-14 12:25:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-06-14 12:25:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[btrfs-subvolumes-and-rollback]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="storage"><![CDATA[storage]]></category>
+		<category domain="post_tag" nicename="storage"><![CDATA[storage]]></category>
+		<category domain="post_tag" nicename="btrfs"><![CDATA[btrfs]]></category>
+		<category domain="post_tag" nicename="arch"><![CDATA[arch]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wplinux_file_ext]]></wp:meta_key>
+			<wp:meta_value><![CDATA[.md]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[Finding what filled the disk]]></title>
+		<link>https://example.com/finding-what-filled-the-disk/</link>
+		<pubDate>Wed, 06 May 2026 11:20:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=129</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>The disk is full, <code>du -sh /</code> adds up to half the capacity, and nothing looks wrong. This is the most common storage puzzle there is, and it has three usual answers.</p>
+
+<h2>1. Deleted files still held open</h2>
+
+<pre><code>sudo lsof -nP +L1 | head</code></pre>
+
+<p>A link count of zero with a live file descriptor means the space is allocated to a process, not to a path. <code>du</code> cannot see it because it walks directories. Restarting the holder — usually a log writer that was rotated incorrectly — returns the space instantly.</p>
+
+<h2>2. Files hidden under a mount point</h2>
+
+<pre><code>sudo mkdir /mnt/root-check
+sudo mount --bind / /mnt/root-check
+sudo du -xh --max-depth=2 /mnt/root-check | sort -h | tail</code></pre>
+
+<p>If something wrote to <code>/var/lib/data</code> before the real volume was mounted over it, those files are unreachable through the normal path and invisible to every tool that walks it. A bind mount of the root exposes them.</p>
+
+<h2>3. Inodes, not bytes</h2>
+
+<pre><code>df -i</code></pre>
+
+<p>A mail queue or session directory with millions of tiny files exhausts inodes long before blocks. The error is the same <code>ENOSPC</code>, and no amount of deleting large files helps.</p>
+
+<h2>4. The everyday sweep</h2>
+
+<pre><code>du -xh --max-depth=1 / 2&gt;/dev/null | sort -h | tail -12
+journalctl --disk-usage
+sudo journalctl --vacuum-size=200M</code></pre>
+
+<p><code>-x</code> keeps the walk on one filesystem, which is the flag that stops the search wandering into a network mount and taking twenty minutes to say nothing.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[When du and df disagree, the file you are looking for is already deleted.]]></excerpt:encoded>
+		<wp:post_id>323</wp:post_id>
+		<wp:post_date><![CDATA[2026-05-06 11:20:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-05-06 11:20:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-05-06 11:20:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-05-06 11:20:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[finding-what-filled-the-disk]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="storage"><![CDATA[storage]]></category>
+		<category domain="post_tag" nicename="storage"><![CDATA[storage]]></category>
+		<category domain="post_tag" nicename="perf"><![CDATA[perf]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wplinux_file_ext]]></wp:meta_key>
+			<wp:meta_value><![CDATA[.sh]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[LUKS on removable media]]></title>
+		<link>https://example.com/luks-on-removable-media/</link>
+		<pubDate>Wed, 15 Apr 2026 16:40:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=130</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>An encrypted volume that only opens through a desktop applet is a volume you cannot open from a rescue shell. The command-line path is four steps and works everywhere cryptsetup is installed.</p>
+
+<h2>1. Format</h2>
+
+<pre><code>sudo cryptsetup luksFormat --type luks2 \
+  --cipher aes-xts-plain64 --key-size 512 \
+  --pbkdf argon2id /dev/sdb1</code></pre>
+
+<p>LUKS2 with argon2id is the current default for good reason: the key derivation is memory-hard, so a stolen stick is expensive to attack offline rather than merely slow.</p>
+
+<h2>2. Open, make a filesystem, close</h2>
+
+<pre><code>sudo cryptsetup open /dev/sdb1 usbvault
+sudo mkfs.ext4 -L vault /dev/mapper/usbvault
+sudo mount /dev/mapper/usbvault /mnt
+
+# when finished
+sudo umount /mnt
+sudo cryptsetup close usbvault</code></pre>
+
+<p>Closing matters. An unmounted but still-open mapping leaves the key in kernel memory and the volume one command away from readable.</p>
+
+<h2>3. Keep a second key slot</h2>
+
+<pre><code>sudo cryptsetup luksAddKey /dev/sdb1
+sudo cryptsetup luksDump /dev/sdb1 | grep -A2 Keyslot</code></pre>
+
+<p>Eight slots exist. Using exactly one is how a typo during a passphrase change destroys the data permanently.</p>
+
+<h2>4. Back up the header</h2>
+
+<pre><code>sudo cryptsetup luksHeaderBackup /dev/sdb1 \
+  --header-backup-file luks-header-sdb1.img</code></pre>
+
+<p>The header holds the encrypted master key. Corrupt those few kilobytes and the volume is unrecoverable with any passphrase. Store the backup somewhere that is itself encrypted — the header plus a known passphrase is equivalent to the data.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[An encrypted USB stick that opens on Linux without a graphical helper.]]></excerpt:encoded>
+		<wp:post_id>324</wp:post_id>
+		<wp:post_date><![CDATA[2026-04-15 16:40:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-04-15 16:40:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-04-15 16:40:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-04-15 16:40:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[luks-on-removable-media]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="storage"><![CDATA[storage]]></category>
+		<category domain="category" nicename="security"><![CDATA[security]]></category>
+		<category domain="post_tag" nicename="storage"><![CDATA[storage]]></category>
+		<category domain="post_tag" nicename="security"><![CDATA[security]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wplinux_file_ext]]></wp:meta_key>
+			<wp:meta_value><![CDATA[.sh]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[About]]></title>
+		<link>https://example.com/about/</link>
+		<pubDate>Fri, 01 May 2026 10:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=121</guid>
+		<description></description>
+		<content:encoded><![CDATA[<h2>NAME</h2>
+
+<p>fris — linux enthusiast, backend engineer, dotfiles gardener.</p>
+
+<h2>SYNOPSIS</h2>
+
+<pre><code>fris [--arch] [--vim] [--containers] [--debug]</code></pre>
+
+<h2>DESCRIPTION</h2>
+
+<p>I write minimal notes on Arch Linux, kernel internals, and tooling that survives reboots. Posts are short, tested, and written the week I actually needed the answer.</p>
+
+<p>Philosophy: small tools, plain text, and readable configs. If it can be done in bash and make, it probably should be.</p>
+
+<h2>ENVIRONMENT</h2>
+
+<ul>
+<li><strong>OS:</strong> Arch Linux</li>
+<li><strong>WM:</strong> Hyprland + Waybar</li>
+<li><strong>Editor:</strong> Neovim 0.10</li>
+<li><strong>Shell:</strong> zsh + starship</li>
+</ul>
+
+<h2>SEE ALSO</h2>
+
+<p>The archive, the tag index, and the contact page.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>121</wp:post_id>
+		<wp:post_date><![CDATA[2026-05-01 10:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-05-01 10:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-05-01 10:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-05-01 10:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[about]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>1</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+			<wp:meta_value><![CDATA[default]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[Contact]]></title>
+		<link>https://example.com/contact/</link>
+		<pubDate>Fri, 01 May 2026 10:05:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=122</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Plain text preferred. Patches, corrections and better benchmarks all welcome.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>122</wp:post_id>
+		<wp:post_date><![CDATA[2026-05-01 10:05:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-05-01 10:05:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-05-01 10:05:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-05-01 10:05:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[contact]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>2</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+			<wp:meta_value><![CDATA[template-pages/template-contact.php]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[Categories]]></title>
+		<link>https://example.com/categories/</link>
+		<pubDate>Fri, 01 May 2026 10:10:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=123</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>123</wp:post_id>
+		<wp:post_date><![CDATA[2026-05-01 10:10:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-05-01 10:10:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-05-01 10:10:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-05-01 10:10:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[categories]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>3</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+			<wp:meta_value><![CDATA[template-pages/template-categories.php]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[Tags]]></title>
+		<link>https://example.com/tags/</link>
+		<pubDate>Fri, 01 May 2026 10:15:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=124</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>124</wp:post_id>
+		<wp:post_date><![CDATA[2026-05-01 10:15:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-05-01 10:15:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-05-01 10:15:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-05-01 10:15:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[tags]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>4</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+			<wp:meta_value><![CDATA[template-pages/template-tags.php]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[index]]></title>
+		<link></link>
+		<pubDate>Wed, 19 Aug 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=201</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>201</wp:post_id>
+		<wp:post_date><![CDATA[2026-08-19 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-08-19 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-08-19 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-08-19 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[201]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>1</wp:menu_order>
+		<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="nav_menu" nicename="primary"><![CDATA[Primary]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[custom]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[201]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key>
+			<wp:meta_value><![CDATA[custom]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_target]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_classes]]></wp:meta_key>
+			<wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_xfn]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key>
+			<wp:meta_value><![CDATA[/]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[archive]]></title>
+		<link></link>
+		<pubDate>Wed, 19 Aug 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=202</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>202</wp:post_id>
+		<wp:post_date><![CDATA[2026-08-19 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-08-19 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-08-19 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-08-19 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[202]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>2</wp:menu_order>
+		<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="nav_menu" nicename="primary"><![CDATA[Primary]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[custom]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[202]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key>
+			<wp:meta_value><![CDATA[custom]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_target]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_classes]]></wp:meta_key>
+			<wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_xfn]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key>
+			<wp:meta_value><![CDATA[/2026/]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[category]]></title>
+		<link></link>
+		<pubDate>Wed, 19 Aug 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=203</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>203</wp:post_id>
+		<wp:post_date><![CDATA[2026-08-19 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-08-19 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-08-19 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-08-19 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[203]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>3</wp:menu_order>
+		<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="nav_menu" nicename="primary"><![CDATA[Primary]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[post_type]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[123]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key>
+			<wp:meta_value><![CDATA[page]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_target]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_classes]]></wp:meta_key>
+			<wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_xfn]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[tag]]></title>
+		<link></link>
+		<pubDate>Wed, 19 Aug 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=204</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>204</wp:post_id>
+		<wp:post_date><![CDATA[2026-08-19 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-08-19 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-08-19 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-08-19 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[204]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>4</wp:menu_order>
+		<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="nav_menu" nicename="primary"><![CDATA[Primary]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[post_type]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[124]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key>
+			<wp:meta_value><![CDATA[page]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_target]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_classes]]></wp:meta_key>
+			<wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_xfn]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title><![CDATA[search]]></title>
+		<link></link>
+		<pubDate>Wed, 19 Aug 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[fris]]></dc:creator>
+		<guid isPermaLink="false">https://example.com/?p=205</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>205</wp:post_id>
+		<wp:post_date><![CDATA[2026-08-19 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-08-19 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-08-19 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-08-19 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[205]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>5</wp:menu_order>
+		<wp:post_type><![CDATA[nav_menu_item]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="nav_menu" nicename="primary"><![CDATA[Primary]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_type]]></wp:meta_key>
+			<wp:meta_value><![CDATA[custom]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_menu_item_parent]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_object_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[205]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_object]]></wp:meta_key>
+			<wp:meta_value><![CDATA[custom]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_target]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_classes]]></wp:meta_key>
+			<wp:meta_value><![CDATA[a:1:{i:0;s:0:"";}]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_xfn]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_menu_item_url]]></wp:meta_key>
+			<wp:meta_value><![CDATA[%wplinux_search_url%]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+</channel>
+</rss>
